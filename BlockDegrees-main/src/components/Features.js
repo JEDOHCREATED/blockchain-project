@@ -38,7 +38,7 @@ function Features() {
   const [showSuccessAnimation, setShowSuccessAnimation] = useState(false);
   const [successMessage, setSuccessMessage] = useState("");
 
-  const CONTRACT_ADDRESS = "0x1B1225bb27FAc36e64b8078fCD93A66cb5a746b8";
+  const CONTRACT_ADDRESS = "0x6c42AA2eE30e6660C49F44739133c8A18836988f";
   const features = [
     {
       title: "Blockchain-Powered Degrees",

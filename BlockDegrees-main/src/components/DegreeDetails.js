@@ -31,7 +31,7 @@ function DegreeDetails() {
         const contractInterface = new Interface(contractABI);
 
         const contract = new Contract(
-          "0x1B1225bb27FAc36e64b8078fCD93A66cb5a746b8",
+          "0x6c42AA2eE30e6660C49F44739133c8A18836988f",
           contractInterface,
           provider
         );

@@ -91,7 +91,7 @@ function Hero() {
       const contractInterface = new Interface(contractABI);
 
       const contract = new Contract(
-        "0x18B700395ae2DE3742D9f997D4cAF28ebf302a93",
+        "0xAD62132c4501Eb5E0BD3d6B1B73c1e9884Ed012D",
         contractInterface,
         provider
       );
@@ -141,7 +141,7 @@ function Hero() {
       const contractInterface = new Interface(contractABI);
 
       const contract = new Contract(
-        "0x18B700395ae2DE3742D9f997D4cAF28ebf302a93",
+        "0xAD62132c4501Eb5E0BD3d6B1B73c1e9884Ed012D",
         contractInterface,
         provider
       );
